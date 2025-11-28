@@ -37,6 +37,7 @@ INSTALLED_APPS += (
     "bk_framework_app",
     "rest_framework",
     "drf_yasg",
+    "firstapp",
     
 )
 

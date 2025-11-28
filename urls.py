@@ -12,7 +12,7 @@ specific language governing permissions and limitations under the License.
 """
 
 from django.contrib import admin
-from django.urls import include, re_path
+from django.urls import include, re_path, path
 
 urlpatterns = [
     # 出于安全考虑，默认屏蔽admin访问路径。
@@ -25,4 +25,5 @@ urlpatterns = [
     re_path(r"^account/", include("blueapps.account.urls")),
     
     re_path(r"^i18n/", include("django.conf.urls.i18n")),
+    path('', include('firstapp.urls')),  # 添加这一行
 ]

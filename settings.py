@@ -15,6 +15,7 @@ import os
 
 import pymysql
 
+
 """
 请不要修改该文件
 如果你需要对settings里的内容做修改，config/default.py 文件中 添加即可
