@@ -26,4 +26,5 @@ urlpatterns = [
     
     re_path(r"^i18n/", include("django.conf.urls.i18n")),
     path('', include('firstapp.urls')),  # 添加这一行
+    path('analysis/', include('analysis.urls')),
 ]
